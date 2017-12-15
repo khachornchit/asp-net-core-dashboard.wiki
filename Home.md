@@ -2,7 +2,7 @@
 
 > We prefer ASP.NET Core because it is a cross-platform, high-performance, open-source framework for building modern,cloud-based, Internet-connected applications, web apps and services, IoT apps, and mobile backends.
 
-> We prefer a modern JavaScript and TypeScript both of Angular and React.
+> We prefer a modern JavaScript and TypeScript both of Angular, React, and Redux.
 
 ## Content
 1. Installation
