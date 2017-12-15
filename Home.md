@@ -19,6 +19,3 @@ We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity 
 * Facebook: https://www.facebook.com/plutosols
 * Email: contact@plutosols.com
 * LinkedIn: www.linkedin.com/in/kajornjit
-* Facebook: https://www.facebook.com/plutosols
-* Email: contact@plutosols.com
-* LinkedIn: www.linkedin.com/in/kajornjit
